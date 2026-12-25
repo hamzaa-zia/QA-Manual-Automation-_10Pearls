@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Get All Posts,100,259,14,2474,448.81,0.000%,.00126,0.04,0.00,28550.8
+TOTAL,100,259,14,2474,448.81,0.000%,.00126,0.04,0.00,28550.8
