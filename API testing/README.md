@@ -94,11 +94,11 @@ capacity or production scalability.
 
 ## Submission checklist
 
--   [ ] Postman Collection JSON exported and committed.
--   [ ] Postman Environment JSON included only if an environment was
+-   [🗸] Postman Collection JSON exported and committed.
+-   [🗸] Postman Environment JSON included only if an environment was
     used.
--   [ ] JMeter `.jmx` test plan committed.
--   [ ] JMeter Summary Report CSV committed.
--   [ ] JMeter result screenshots added.
--   [ ] README.md committed.
--   [ ] Repository pushed to GitHub and the repository URL submitted.
+-   [🗸] JMeter `.jmx` test plan committed.
+-   [🗸] JMeter Summary Report CSV committed.
+-   [🗸] JMeter result screenshots added.
+-   [🗸] README.md committed.
+-   [🗸] Repository pushed to GitHub and the repository URL submitted.
