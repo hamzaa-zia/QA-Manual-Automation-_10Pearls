@@ -21,29 +21,8 @@ API.
   Update Existing Post   PUT      `/posts/1`   200 OK
   Delete Existing Post   DELETE   `/posts/1`   200 OK
 
-## Repository contents
 
-Place the exported files in the repository using a structure similar to
-this:
-
-``` text
-JSONPlaceholder-API-Testing/
-├── postman/
-│   ├── JSONPlaceholder_API_Testing.postman_collection.json
-│   └── JSONPlaceholder_Environment.postman_environment.json   # Include only if used
-├── jmeter/
-│   └── JSONPlaceholder_API_Test.jmx
-├── reports/
-│   ├── JMeter_Summary_Report.csv
-│   └── screenshots/
-│       ├── JMeter_Summary_Report.png
-│       └── JMeter_View_Results.png
-└── README.md
-```
-
-Rename exported files if necessary so that they match the names above.
-If no Postman environment was used, omit the environment file and state
-**Postman Environment: Not used** in the submission.
+**Postman Environment: Not used**.
 
 ## Running the Postman tests
 
@@ -104,8 +83,6 @@ With five enabled samplers, 10 users, and 5 loops, the expected total is
 -   **Overall average response time:** 261 ms.
 -   **Recorded error rate:** 0.00%.
 
-The CSV report and screenshots in `reports/` should be used as
-supporting evidence for these results.
 
 ## Notes and limitations
 
